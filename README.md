@@ -107,19 +107,24 @@ YOLOv8 · LightGBM · FastAPI · MCP · Google Gemini
 
 ---
 
+
 ## 📊 GitHub Contributions
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/github-snake/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/github-snake/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/github-snake/output/github-snake.svg" alt="GitHub contribution snake animation" width="100%" />
-  </picture>
-</p>
-
----
-
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/TAARUNEESHWARAN-027/github-snake/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/TAARUNEESHWARAN-027/github-snake/output/github-snake.svg" />
+  <img
+    src="https://raw.githubusercontent.com/TAARUNEESHWARAN-027/github-snake/output/github-snake.svg"
+    alt="GitHub contribution snake animation"
+    width="100%" />
+</picture>
+
+</div>
+
 
 ## 📫 Let's Connect
 
